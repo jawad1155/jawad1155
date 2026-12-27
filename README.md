@@ -2,7 +2,7 @@
 
 **Computer Science Undergrad | Aspiring AI/ML Engineer & Data Scientist**
 
-I build practical software across machine learning, backend systems, and algorithmic problem solving. My work focuses on turning complex data and AI capabilities into clear, useful products.
+I build practical software across AI and C++, from tools that turn customer feedback into useful insights to interactive console games. My work focuses on turning complex data and AI capabilities into clear, useful products.
 
 - 🔭 Currently building **AI-powered applications** and exploring machine learning systems
 - 🌱 Strengthening skills in **Python, C++, data science, APIs, and model integration**
